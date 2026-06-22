@@ -1,0 +1,1402 @@
+[
+  {
+    "true": 51870,
+    "pred": 45995,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 40,030, Week 2: 30,268, Week 3: 41,000, Week 4: 34,152, Week 5: 45,051, Week 6: 30,188, Week 7: 46,513, Week 8: 31,815.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "45,995"
+  },
+  {
+    "true": 35263,
+    "pred": 31035,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 30,268, Week 2: 41,000, Week 3: 34,152, Week 4: 45,051, Week 5: 30,188, Week 6: 46,513, Week 7: 31,815, Week 8: 51,870.\nPromo active: No. Month: 8.\nPredict Week 9 sales:",
+    "completion": "31,035"
+  },
+  {
+    "true": 50476,
+    "pred": 49995,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 41,000, Week 2: 34,152, Week 3: 45,051, Week 4: 30,188, Week 5: 46,513, Week 6: 31,815, Week 7: 51,870, Week 8: 35,263.\nPromo active: Yes. Month: 8.\nPredict Week 9 sales:",
+    "completion": "49,995"
+  },
+  {
+    "true": 43642,
+    "pred": 30591,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,152, Week 2: 45,051, Week 3: 30,188, Week 4: 46,513, Week 5: 31,815, Week 6: 51,870, Week 7: 35,263, Week 8: 50,476.\nPromo active: No. Month: 8.\nPredict Week 9 sales:",
+    "completion": "30,591"
+  },
+  {
+    "true": 73703,
+    "pred": 51115,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 45,051, Week 2: 30,188, Week 3: 46,513, Week 4: 31,815, Week 5: 51,870, Week 6: 35,263, Week 7: 50,476, Week 8: 43,642.\nPromo active: Yes. Month: 8.\nPredict Week 9 sales:",
+    "completion": "51,115"
+  },
+  {
+    "true": 56780,
+    "pred": 34015,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 30,188, Week 2: 46,513, Week 3: 31,815, Week 4: 51,870, Week 5: 35,263, Week 6: 50,476, Week 7: 43,642, Week 8: 73,703.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "34,015"
+  },
+  {
+    "true": 76234,
+    "pred": 100115,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 46,513, Week 2: 31,815, Week 3: 51,870, Week 4: 35,263, Week 5: 50,476, Week 6: 43,642, Week 7: 73,703, Week 8: 56,780.\nPromo active: Yes. Month: 9.\nPredict Week 9 sales:",
+    "completion": "100,115"
+  },
+  {
+    "true": 55782,
+    "pred": 50500,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 31,815, Week 2: 51,870, Week 3: 35,263, Week 4: 50,476, Week 5: 43,642, Week 6: 73,703, Week 7: 56,780, Week 8: 76,234.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "50,500"
+  },
+  {
+    "true": 69641,
+    "pred": 92955,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 51,870, Week 2: 35,263, Week 3: 50,476, Week 4: 43,642, Week 5: 73,703, Week 6: 56,780, Week 7: 76,234, Week 8: 55,782.\nPromo active: Yes. Month: 9.\nPredict Week 9 sales:",
+    "completion": "92,955"
+  },
+  {
+    "true": 37676,
+    "pred": 50995,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,263, Week 2: 50,476, Week 3: 43,642, Week 4: 73,703, Week 5: 56,780, Week 6: 76,234, Week 7: 55,782, Week 8: 69,641.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "50,995"
+  },
+  {
+    "true": 59562,
+    "pred": 60591,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 50,476, Week 2: 43,642, Week 3: 73,703, Week 4: 56,780, Week 5: 76,234, Week 6: 55,782, Week 7: 69,641, Week 8: 37,676.\nPromo active: Yes. Month: 10.\nPredict Week 9 sales:",
+    "completion": "60,591"
+  },
+  {
+    "true": 66868,
+    "pred": 42042,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 43,642, Week 2: 73,703, Week 3: 56,780, Week 4: 76,234, Week 5: 55,782, Week 6: 69,641, Week 7: 37,676, Week 8: 59,562.\nPromo active: No. Month: 10.\nPredict Week 9 sales:",
+    "completion": "42,042"
+  },
+  {
+    "true": 87631,
+    "pred": 100912,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 73,703, Week 2: 56,780, Week 3: 76,234, Week 4: 55,782, Week 5: 69,641, Week 6: 37,676, Week 7: 59,562, Week 8: 66,868.\nPromo active: Yes. Month: 10.\nPredict Week 9 sales:",
+    "completion": "100,912"
+  },
+  {
+    "true": 48707,
+    "pred": 60954,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 56,780, Week 2: 76,234, Week 3: 55,782, Week 4: 69,641, Week 5: 37,676, Week 6: 59,562, Week 7: 66,868, Week 8: 87,631.\nPromo active: No. Month: 10.\nPredict Week 9 sales:",
+    "completion": "60,954"
+  },
+  {
+    "true": 43214,
+    "pred": 64449,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 76,234, Week 2: 55,782, Week 3: 69,641, Week 4: 37,676, Week 5: 59,562, Week 6: 66,868, Week 7: 87,631, Week 8: 48,707.\nPromo active: Yes. Month: 11.\nPredict Week 9 sales:",
+    "completion": "64,449"
+  },
+  {
+    "true": 27239,
+    "pred": 59994,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 55,782, Week 2: 69,641, Week 3: 37,676, Week 4: 59,562, Week 5: 66,868, Week 6: 87,631, Week 7: 48,707, Week 8: 43,214.\nPromo active: No. Month: 11.\nPredict Week 9 sales:",
+    "completion": "59,994"
+  },
+  {
+    "true": 37966,
+    "pred": 39999,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 69,641, Week 2: 37,676, Week 3: 59,562, Week 4: 66,868, Week 5: 87,631, Week 6: 48,707, Week 7: 43,214, Week 8: 27,239.\nPromo active: Yes. Month: 11.\nPredict Week 9 sales:",
+    "completion": "39,999"
+  },
+  {
+    "true": 32740,
+    "pred": 29499,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,676, Week 2: 59,562, Week 3: 66,868, Week 4: 87,631, Week 5: 48,707, Week 6: 43,214, Week 7: 27,239, Week 8: 37,966.\nPromo active: No. Month: 11.\nPredict Week 9 sales:",
+    "completion": "29,499"
+  },
+  {
+    "true": 44954,
+    "pred": 49994,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 59,562, Week 2: 66,868, Week 3: 87,631, Week 4: 48,707, Week 5: 43,214, Week 6: 27,239, Week 7: 37,966, Week 8: 32,740.\nPromo active: Yes. Month: 12.\nPredict Week 9 sales:",
+    "completion": "49,994"
+  },
+  {
+    "true": 32611,
+    "pred": 30191,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 66,868, Week 2: 87,631, Week 3: 48,707, Week 4: 43,214, Week 5: 27,239, Week 6: 37,966, Week 7: 32,740, Week 8: 44,954.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "30,191"
+  },
+  {
+    "true": 57932,
+    "pred": 49995,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 87,631, Week 2: 48,707, Week 3: 43,214, Week 4: 27,239, Week 5: 37,966, Week 6: 32,740, Week 7: 44,954, Week 8: 32,611.\nPromo active: Yes. Month: 12.\nPredict Week 9 sales:",
+    "completion": "49,995"
+  },
+  {
+    "true": 24291,
+    "pred": 32004,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 48,707, Week 2: 43,214, Week 3: 27,239, Week 4: 37,966, Week 5: 32,740, Week 6: 44,954, Week 7: 32,611, Week 8: 57,932.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "32,004"
+  },
+  {
+    "true": 27516,
+    "pred": 24024,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 43,214, Week 2: 27,239, Week 3: 37,966, Week 4: 32,740, Week 5: 44,954, Week 6: 32,611, Week 7: 57,932, Week 8: 24,291.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "24,024"
+  },
+  {
+    "true": 41463,
+    "pred": 39999,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 27,239, Week 2: 37,966, Week 3: 32,740, Week 4: 44,954, Week 5: 32,611, Week 6: 57,932, Week 7: 24,291, Week 8: 27,516.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "39,999"
+  },
+  {
+    "true": 26498,
+    "pred": 26019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,966, Week 2: 32,740, Week 3: 44,954, Week 4: 32,611, Week 5: 57,932, Week 6: 24,291, Week 7: 27,516, Week 8: 41,463.\nPromo active: No. Month: 1.\nPredict Week 9 sales:",
+    "completion": "26,019"
+  },
+  {
+    "true": 40948,
+    "pred": 41111,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,740, Week 2: 44,954, Week 3: 32,611, Week 4: 57,932, Week 5: 24,291, Week 6: 27,516, Week 7: 41,463, Week 8: 26,498.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "41,111"
+  },
+  {
+    "true": 31140,
+    "pred": 26650,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 44,954, Week 2: 32,611, Week 3: 57,932, Week 4: 24,291, Week 5: 27,516, Week 6: 41,463, Week 7: 26,498, Week 8: 40,948.\nPromo active: No. Month: 1.\nPredict Week 9 sales:",
+    "completion": "26,650"
+  },
+  {
+    "true": 43201,
+    "pred": 41411,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,611, Week 2: 57,932, Week 3: 24,291, Week 4: 27,516, Week 5: 41,463, Week 6: 26,498, Week 7: 40,948, Week 8: 31,140.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "41,411"
+  },
+  {
+    "true": 29152,
+    "pred": 26019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 57,932, Week 2: 24,291, Week 3: 27,516, Week 4: 41,463, Week 5: 26,498, Week 6: 40,948, Week 7: 31,140, Week 8: 43,201.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "26,019"
+  },
+  {
+    "true": 39170,
+    "pred": 41411,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,291, Week 2: 27,516, Week 3: 41,463, Week 4: 26,498, Week 5: 40,948, Week 6: 31,140, Week 7: 43,201, Week 8: 29,152.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "41,411"
+  },
+  {
+    "true": 30406,
+    "pred": 29994,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 27,516, Week 2: 41,463, Week 3: 26,498, Week 4: 40,948, Week 5: 31,140, Week 6: 43,201, Week 7: 29,152, Week 8: 39,170.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "29,994"
+  },
+  {
+    "true": 38725,
+    "pred": 41914,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 41,463, Week 2: 26,498, Week 3: 40,948, Week 4: 31,140, Week 5: 43,201, Week 6: 29,152, Week 7: 39,170, Week 8: 30,406.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "41,914"
+  },
+  {
+    "true": 27236,
+    "pred": 29019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,498, Week 2: 40,948, Week 3: 31,140, Week 4: 43,201, Week 5: 29,152, Week 6: 39,170, Week 7: 30,406, Week 8: 38,725.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "29,019"
+  },
+  {
+    "true": 37939,
+    "pred": 39544,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 40,948, Week 2: 31,140, Week 3: 43,201, Week 4: 29,152, Week 5: 39,170, Week 6: 30,406, Week 7: 38,725, Week 8: 27,236.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "39,544"
+  },
+  {
+    "true": 27019,
+    "pred": 30301,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 31,140, Week 2: 43,201, Week 3: 29,152, Week 4: 39,170, Week 5: 30,406, Week 6: 38,725, Week 7: 27,236, Week 8: 37,939.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "30,301"
+  },
+  {
+    "true": 40889,
+    "pred": 38195,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 43,201, Week 2: 29,152, Week 3: 39,170, Week 4: 30,406, Week 5: 38,725, Week 6: 27,236, Week 7: 37,939, Week 8: 27,019.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "38,195"
+  },
+  {
+    "true": 27809,
+    "pred": 29029,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 29,152, Week 2: 39,170, Week 3: 30,406, Week 4: 38,725, Week 5: 27,236, Week 6: 37,939, Week 7: 27,019, Week 8: 40,889.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "29,029"
+  },
+  {
+    "true": 40124,
+    "pred": 39999,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,170, Week 2: 30,406, Week 3: 38,725, Week 4: 27,236, Week 5: 37,939, Week 6: 27,019, Week 7: 40,889, Week 8: 27,809.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "39,999"
+  },
+  {
+    "true": 23128,
+    "pred": 27024,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 30,406, Week 2: 38,725, Week 3: 27,236, Week 4: 37,939, Week 5: 27,019, Week 6: 40,889, Week 7: 27,809, Week 8: 40,124.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "27,024"
+  },
+  {
+    "true": 42497,
+    "pred": 39535,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 38,725, Week 2: 27,236, Week 3: 37,939, Week 4: 27,019, Week 5: 40,889, Week 6: 27,809, Week 7: 40,124, Week 8: 23,128.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "39,535"
+  },
+  {
+    "true": 44300,
+    "pred": 40994,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 27,236, Week 2: 37,939, Week 3: 27,019, Week 4: 40,889, Week 5: 27,809, Week 6: 40,124, Week 7: 23,128, Week 8: 42,497.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "40,994"
+  },
+  {
+    "true": 28681,
+    "pred": 26054,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,939, Week 2: 27,019, Week 3: 40,889, Week 4: 27,809, Week 5: 40,124, Week 6: 23,128, Week 7: 42,497, Week 8: 44,300.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "26,054"
+  },
+  {
+    "true": 38309,
+    "pred": 41111,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 27,019, Week 2: 40,889, Week 3: 27,809, Week 4: 40,124, Week 5: 23,128, Week 6: 42,497, Week 7: 44,300, Week 8: 28,681.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "41,111"
+  },
+  {
+    "true": 29051,
+    "pred": 29019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 40,889, Week 2: 27,809, Week 3: 40,124, Week 4: 23,128, Week 5: 42,497, Week 6: 44,300, Week 7: 28,681, Week 8: 38,309.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "29,019"
+  },
+  {
+    "true": 45238,
+    "pred": 42114,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 27,809, Week 2: 40,124, Week 3: 23,128, Week 4: 42,497, Week 5: 44,300, Week 6: 28,681, Week 7: 38,309, Week 8: 29,051.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "42,114"
+  },
+  {
+    "true": 26919,
+    "pred": 29024,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 40,124, Week 2: 23,128, Week 3: 42,497, Week 4: 44,300, Week 5: 28,681, Week 6: 38,309, Week 7: 29,051, Week 8: 45,238.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "29,024"
+  },
+  {
+    "true": 38702,
+    "pred": 42115,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,128, Week 2: 42,497, Week 3: 44,300, Week 4: 28,681, Week 5: 38,309, Week 6: 29,051, Week 7: 45,238, Week 8: 26,919.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "42,115"
+  },
+  {
+    "true": 30189,
+    "pred": 29029,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 42,497, Week 2: 44,300, Week 3: 28,681, Week 4: 38,309, Week 5: 29,051, Week 6: 45,238, Week 7: 26,919, Week 8: 38,702.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "29,029"
+  },
+  {
+    "true": 47750,
+    "pred": 45995,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 44,300, Week 2: 28,681, Week 3: 38,309, Week 4: 29,051, Week 5: 45,238, Week 6: 26,919, Week 7: 38,702, Week 8: 30,189.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "45,995"
+  },
+  {
+    "true": 29934,
+    "pred": 26024,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 28,681, Week 2: 38,309, Week 3: 29,051, Week 4: 45,238, Week 5: 26,919, Week 6: 38,702, Week 7: 30,189, Week 8: 47,750.\nPromo active: No. Month: 7.\nPredict Week 9 sales:",
+    "completion": "26,024"
+  },
+  {
+    "true": 39103,
+    "pred": 42914,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 38,309, Week 2: 29,051, Week 3: 45,238, Week 4: 26,919, Week 5: 38,702, Week 6: 30,189, Week 7: 47,750, Week 8: 29,934.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "42,914"
+  },
+  {
+    "true": 29178,
+    "pred": 29999,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 29,051, Week 2: 45,238, Week 3: 26,919, Week 4: 38,702, Week 5: 30,189, Week 6: 47,750, Week 7: 29,934, Week 8: 39,103.\nPromo active: No. Month: 7.\nPredict Week 9 sales:",
+    "completion": "29,999"
+  },
+  {
+    "true": 44189,
+    "pred": 44444,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 45,238, Week 2: 26,919, Week 3: 38,702, Week 4: 30,189, Week 5: 47,750, Week 6: 29,934, Week 7: 39,103, Week 8: 29,178.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "44,444"
+  },
+  {
+    "true": 39189,
+    "pred": 42942,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,919, Week 2: 38,702, Week 3: 30,189, Week 4: 47,750, Week 5: 29,934, Week 6: 39,103, Week 7: 29,178, Week 8: 44,189.\nPromo active: Yes. Month: 8.\nPredict Week 9 sales:",
+    "completion": "42,942"
+  },
+  {
+    "true": 26342,
+    "pred": 30195,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 38,702, Week 2: 30,189, Week 3: 47,750, Week 4: 29,934, Week 5: 39,103, Week 6: 29,178, Week 7: 44,189, Week 8: 39,189.\nPromo active: No. Month: 8.\nPredict Week 9 sales:",
+    "completion": "30,195"
+  },
+  {
+    "true": 39369,
+    "pred": 41111,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 30,189, Week 2: 47,750, Week 3: 29,934, Week 4: 39,103, Week 5: 29,178, Week 6: 44,189, Week 7: 39,189, Week 8: 26,342.\nPromo active: Yes. Month: 8.\nPredict Week 9 sales:",
+    "completion": "41,111"
+  },
+  {
+    "true": 30040,
+    "pred": 29029,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 47,750, Week 2: 29,934, Week 3: 39,103, Week 4: 29,178, Week 5: 44,189, Week 6: 39,189, Week 7: 26,342, Week 8: 39,369.\nPromo active: No. Month: 8.\nPredict Week 9 sales:",
+    "completion": "29,029"
+  },
+  {
+    "true": 42288,
+    "pred": 44444,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 29,934, Week 2: 39,103, Week 3: 29,178, Week 4: 44,189, Week 5: 39,189, Week 6: 26,342, Week 7: 39,369, Week 8: 30,040.\nPromo active: Yes. Month: 9.\nPredict Week 9 sales:",
+    "completion": "44,444"
+  },
+  {
+    "true": 28213,
+    "pred": 26026,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,103, Week 2: 29,178, Week 3: 44,189, Week 4: 39,189, Week 5: 26,342, Week 6: 39,369, Week 7: 30,040, Week 8: 42,288.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "26,026"
+  },
+  {
+    "true": 36689,
+    "pred": 42019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 29,178, Week 2: 44,189, Week 3: 39,189, Week 4: 26,342, Week 5: 39,369, Week 6: 30,040, Week 7: 42,288, Week 8: 28,213.\nPromo active: Yes. Month: 9.\nPredict Week 9 sales:",
+    "completion": "42,019"
+  },
+  {
+    "true": 26896,
+    "pred": 29015,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 44,189, Week 2: 39,189, Week 3: 26,342, Week 4: 39,369, Week 5: 30,040, Week 6: 42,288, Week 7: 28,213, Week 8: 36,689.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "29,015"
+  },
+  {
+    "true": 34126,
+    "pred": 39311,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,189, Week 2: 26,342, Week 3: 39,369, Week 4: 30,040, Week 5: 42,288, Week 6: 28,213, Week 7: 36,689, Week 8: 26,896.\nPromo active: Yes. Month: 9.\nPredict Week 9 sales:",
+    "completion": "39,311"
+  },
+  {
+    "true": 33813,
+    "pred": 36534,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,342, Week 2: 39,369, Week 3: 30,040, Week 4: 42,288, Week 5: 28,213, Week 6: 36,689, Week 7: 26,896, Week 8: 34,126.\nPromo active: Yes. Month: 10.\nPredict Week 9 sales:",
+    "completion": "36,534"
+  },
+  {
+    "true": 23004,
+    "pred": 26914,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,369, Week 2: 30,040, Week 3: 42,288, Week 4: 28,213, Week 5: 36,689, Week 6: 26,896, Week 7: 34,126, Week 8: 33,813.\nPromo active: No. Month: 10.\nPredict Week 9 sales:",
+    "completion": "26,914"
+  },
+  {
+    "true": 32180,
+    "pred": 34411,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 30,040, Week 2: 42,288, Week 3: 28,213, Week 4: 36,689, Week 5: 26,896, Week 6: 34,126, Week 7: 33,813, Week 8: 23,004.\nPromo active: Yes. Month: 10.\nPredict Week 9 sales:",
+    "completion": "34,411"
+  },
+  {
+    "true": 24033,
+    "pred": 24044,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 42,288, Week 2: 28,213, Week 3: 36,689, Week 4: 26,896, Week 5: 34,126, Week 6: 33,813, Week 7: 23,004, Week 8: 32,180.\nPromo active: No. Month: 10.\nPredict Week 9 sales:",
+    "completion": "24,044"
+  },
+  {
+    "true": 41253,
+    "pred": 34495,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 28,213, Week 2: 36,689, Week 3: 26,896, Week 4: 34,126, Week 5: 33,813, Week 6: 23,004, Week 7: 32,180, Week 8: 24,033.\nPromo active: Yes. Month: 11.\nPredict Week 9 sales:",
+    "completion": "34,495"
+  },
+  {
+    "true": 33525,
+    "pred": 41411,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,689, Week 2: 26,896, Week 3: 34,126, Week 4: 33,813, Week 5: 23,004, Week 6: 32,180, Week 7: 24,033, Week 8: 41,253.\nPromo active: Yes. Month: 11.\nPredict Week 9 sales:",
+    "completion": "41,411"
+  },
+  {
+    "true": 25182,
+    "pred": 24014,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,896, Week 2: 34,126, Week 3: 33,813, Week 4: 23,004, Week 5: 32,180, Week 6: 24,033, Week 7: 41,253, Week 8: 33,525.\nPromo active: No. Month: 11.\nPredict Week 9 sales:",
+    "completion": "24,014"
+  },
+  {
+    "true": 40308,
+    "pred": 35555,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,126, Week 2: 33,813, Week 3: 23,004, Week 4: 32,180, Week 5: 24,033, Week 6: 41,253, Week 7: 33,525, Week 8: 25,182.\nPromo active: Yes. Month: 11.\nPredict Week 9 sales:",
+    "completion": "35,555"
+  },
+  {
+    "true": 43230,
+    "pred": 41912,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,813, Week 2: 23,004, Week 3: 32,180, Week 4: 24,033, Week 5: 41,253, Week 6: 33,525, Week 7: 25,182, Week 8: 40,308.\nPromo active: Yes. Month: 12.\nPredict Week 9 sales:",
+    "completion": "41,912"
+  },
+  {
+    "true": 28964,
+    "pred": 33333,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,004, Week 2: 32,180, Week 3: 24,033, Week 4: 41,253, Week 5: 33,525, Week 6: 25,182, Week 7: 40,308, Week 8: 43,230.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "33,333"
+  },
+  {
+    "true": 49584,
+    "pred": 40995,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,180, Week 2: 24,033, Week 3: 41,253, Week 4: 33,525, Week 5: 25,182, Week 6: 40,308, Week 7: 43,230, Week 8: 28,964.\nPromo active: Yes. Month: 12.\nPredict Week 9 sales:",
+    "completion": "40,995"
+  },
+  {
+    "true": 24564,
+    "pred": 29994,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,033, Week 2: 41,253, Week 3: 33,525, Week 4: 25,182, Week 5: 40,308, Week 6: 43,230, Week 7: 28,964, Week 8: 49,584.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "29,994"
+  },
+  {
+    "true": 25885,
+    "pred": 25019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 41,253, Week 2: 33,525, Week 3: 25,182, Week 4: 40,308, Week 5: 43,230, Week 6: 28,964, Week 7: 49,584, Week 8: 24,564.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "25,019"
+  },
+  {
+    "true": 36961,
+    "pred": 36034,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,525, Week 2: 25,182, Week 3: 40,308, Week 4: 43,230, Week 5: 28,964, Week 6: 49,584, Week 7: 24,564, Week 8: 25,885.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "36,034"
+  },
+  {
+    "true": 33859,
+    "pred": 49999,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 25,182, Week 2: 40,308, Week 3: 43,230, Week 4: 28,964, Week 5: 49,584, Week 6: 24,564, Week 7: 25,885, Week 8: 36,961.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "49,999"
+  },
+  {
+    "true": 21955,
+    "pred": 26024,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 40,308, Week 2: 43,230, Week 3: 28,964, Week 4: 49,584, Week 5: 24,564, Week 6: 25,885, Week 7: 36,961, Week 8: 33,859.\nPromo active: No. Month: 1.\nPredict Week 9 sales:",
+    "completion": "26,024"
+  },
+  {
+    "true": 40966,
+    "pred": 35355,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 43,230, Week 2: 28,964, Week 3: 49,584, Week 4: 24,564, Week 5: 25,885, Week 6: 36,961, Week 7: 33,859, Week 8: 21,955.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "35,355"
+  },
+  {
+    "true": 37070,
+    "pred": 36995,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 28,964, Week 2: 49,584, Week 3: 24,564, Week 4: 25,885, Week 5: 36,961, Week 6: 33,859, Week 7: 21,955, Week 8: 40,966.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "36,995"
+  },
+  {
+    "true": 24228,
+    "pred": 22056,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 49,584, Week 2: 24,564, Week 3: 25,885, Week 4: 36,961, Week 5: 33,859, Week 6: 21,955, Week 7: 40,966, Week 8: 37,070.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "22,056"
+  },
+  {
+    "true": 33707,
+    "pred": 36514,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,564, Week 2: 25,885, Week 3: 36,961, Week 4: 33,859, Week 5: 21,955, Week 6: 40,966, Week 7: 37,070, Week 8: 24,228.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "36,514"
+  },
+  {
+    "true": 27063,
+    "pred": 25015,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 25,885, Week 2: 36,961, Week 3: 33,859, Week 4: 21,955, Week 5: 40,966, Week 6: 37,070, Week 7: 24,228, Week 8: 33,707.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "25,015"
+  },
+  {
+    "true": 38507,
+    "pred": 39595,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,961, Week 2: 33,859, Week 3: 21,955, Week 4: 40,966, Week 5: 37,070, Week 6: 24,228, Week 7: 33,707, Week 8: 27,063.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "39,595"
+  },
+  {
+    "true": 24921,
+    "pred": 24044,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,859, Week 2: 21,955, Week 3: 40,966, Week 4: 37,070, Week 5: 24,228, Week 6: 33,707, Week 7: 27,063, Week 8: 38,507.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "24,044"
+  },
+  {
+    "true": 36700,
+    "pred": 38159,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 21,955, Week 2: 40,966, Week 3: 37,070, Week 4: 24,228, Week 5: 33,707, Week 6: 27,063, Week 7: 38,507, Week 8: 24,921.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "38,159"
+  },
+  {
+    "true": 24152,
+    "pred": 26019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 40,966, Week 2: 37,070, Week 3: 24,228, Week 4: 33,707, Week 5: 27,063, Week 6: 38,507, Week 7: 24,921, Week 8: 36,700.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "26,019"
+  },
+  {
+    "true": 39428,
+    "pred": 38193,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,070, Week 2: 24,228, Week 3: 33,707, Week 4: 27,063, Week 5: 38,507, Week 6: 24,921, Week 7: 36,700, Week 8: 24,152.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "38,193"
+  },
+  {
+    "true": 21344,
+    "pred": 25050,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,228, Week 2: 33,707, Week 3: 27,063, Week 4: 38,507, Week 5: 24,921, Week 6: 36,700, Week 7: 24,152, Week 8: 39,428.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "25,050"
+  },
+  {
+    "true": 36826,
+    "pred": 35914,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,707, Week 2: 27,063, Week 3: 38,507, Week 4: 24,921, Week 5: 36,700, Week 6: 24,152, Week 7: 39,428, Week 8: 21,344.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "35,914"
+  },
+  {
+    "true": 24137,
+    "pred": 22009,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 27,063, Week 2: 38,507, Week 3: 24,921, Week 4: 36,700, Week 5: 24,152, Week 6: 39,428, Week 7: 21,344, Week 8: 36,826.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "22,009"
+  },
+  {
+    "true": 41065,
+    "pred": 39595,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 38,507, Week 2: 24,921, Week 3: 36,700, Week 4: 24,152, Week 5: 39,428, Week 6: 21,344, Week 7: 36,826, Week 8: 24,137.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "39,595"
+  },
+  {
+    "true": 38657,
+    "pred": 36959,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,921, Week 2: 36,700, Week 3: 24,152, Week 4: 39,428, Week 5: 21,344, Week 6: 36,826, Week 7: 24,137, Week 8: 41,065.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "36,959"
+  },
+  {
+    "true": 24737,
+    "pred": 24044,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,700, Week 2: 24,152, Week 3: 39,428, Week 4: 21,344, Week 5: 36,826, Week 6: 24,137, Week 7: 41,065, Week 8: 38,657.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "24,044"
+  },
+  {
+    "true": 34239,
+    "pred": 36545,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,152, Week 2: 39,428, Week 3: 21,344, Week 4: 36,826, Week 5: 24,137, Week 6: 41,065, Week 7: 38,657, Week 8: 24,737.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "36,545"
+  },
+  {
+    "true": 27122,
+    "pred": 25014,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,428, Week 2: 21,344, Week 3: 36,826, Week 4: 24,137, Week 5: 41,065, Week 6: 38,657, Week 7: 24,737, Week 8: 34,239.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "25,014"
+  },
+  {
+    "true": 36485,
+    "pred": 39195,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 21,344, Week 2: 36,826, Week 3: 24,137, Week 4: 41,065, Week 5: 38,657, Week 6: 24,737, Week 7: 34,239, Week 8: 27,122.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "39,195"
+  },
+  {
+    "true": 28245,
+    "pred": 24044,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,826, Week 2: 24,137, Week 3: 41,065, Week 4: 38,657, Week 5: 24,737, Week 6: 34,239, Week 7: 27,122, Week 8: 36,485.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "24,044"
+  },
+  {
+    "true": 39289,
+    "pred": 41115,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,137, Week 2: 41,065, Week 3: 38,657, Week 4: 24,737, Week 5: 34,239, Week 6: 27,122, Week 7: 36,485, Week 8: 28,245.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "41,115"
+  },
+  {
+    "true": 25856,
+    "pred": 28029,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 41,065, Week 2: 38,657, Week 3: 24,737, Week 4: 34,239, Week 5: 27,122, Week 6: 36,485, Week 7: 28,245, Week 8: 39,289.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "28,029"
+  },
+  {
+    "true": 39153,
+    "pred": 39334,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 38,657, Week 2: 24,737, Week 3: 34,239, Week 4: 27,122, Week 5: 36,485, Week 6: 28,245, Week 7: 39,289, Week 8: 25,856.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "39,334"
+  },
+  {
+    "true": 26821,
+    "pred": 26019,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,737, Week 2: 34,239, Week 3: 27,122, Week 4: 36,485, Week 5: 28,245, Week 6: 39,289, Week 7: 25,856, Week 8: 39,153.\nPromo active: No. Month: 7.\nPredict Week 9 sales:",
+    "completion": "26,019"
+  },
+  {
+    "true": 34754,
+    "pred": 39999,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,239, Week 2: 27,122, Week 3: 36,485, Week 4: 28,245, Week 5: 39,289, Week 6: 25,856, Week 7: 39,153, Week 8: 26,821.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "39,999"
+  },
+  {
+    "true": 23412,
+    "pred": 26024,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 27,122, Week 2: 36,485, Week 3: 28,245, Week 4: 39,289, Week 5: 25,856, Week 6: 39,153, Week 7: 26,821, Week 8: 34,754.\nPromo active: No. Month: 7.\nPredict Week 9 sales:",
+    "completion": "26,024"
+  },
+  {
+    "true": 36343,
+    "pred": 39595,
+    "store": 126,
+    "prompt": "Store 126 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,485, Week 2: 28,245, Week 3: 39,289, Week 4: 25,856, Week 5: 39,153, Week 6: 26,821, Week 7: 34,754, Week 8: 23,412.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "39,595"
+  },
+  {
+    "true": 20424,
+    "pred": 24059,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 21,550, Week 2: 23,998, Week 3: 34,396, Week 4: 24,893, Week 5: 36,947, Week 6: 23,397, Week 7: 37,139, Week 8: 35,505.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "24,059"
+  },
+  {
+    "true": 35716,
+    "pred": 36015,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,998, Week 2: 34,396, Week 3: 24,893, Week 4: 36,947, Week 5: 23,397, Week 6: 37,139, Week 7: 35,505, Week 8: 20,424.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "36,015"
+  },
+  {
+    "true": 22853,
+    "pred": 21016,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,396, Week 2: 24,893, Week 3: 36,947, Week 4: 23,397, Week 5: 37,139, Week 6: 35,505, Week 7: 20,424, Week 8: 35,716.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "21,016"
+  },
+  {
+    "true": 32327,
+    "pred": 36565,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,893, Week 2: 36,947, Week 3: 23,397, Week 4: 37,139, Week 5: 35,505, Week 6: 20,424, Week 7: 35,716, Week 8: 22,853.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "36,565"
+  },
+  {
+    "true": 32344,
+    "pred": 35115,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,947, Week 2: 23,397, Week 3: 37,139, Week 4: 35,505, Week 5: 20,424, Week 6: 35,716, Week 7: 22,853, Week 8: 32,327.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "35,115"
+  },
+  {
+    "true": 21873,
+    "pred": 22056,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,397, Week 2: 37,139, Week 3: 35,505, Week 4: 20,424, Week 5: 35,716, Week 6: 22,853, Week 7: 32,327, Week 8: 32,344.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "22,056"
+  },
+  {
+    "true": 35585,
+    "pred": 31114,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,139, Week 2: 35,505, Week 3: 20,424, Week 4: 35,716, Week 5: 22,853, Week 6: 32,327, Week 7: 32,344, Week 8: 21,873.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "31,114"
+  },
+  {
+    "true": 20971,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,505, Week 2: 20,424, Week 3: 35,716, Week 4: 22,853, Week 5: 32,327, Week 6: 32,344, Week 7: 21,873, Week 8: 35,585.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 33618,
+    "pred": 32032,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 20,424, Week 2: 35,716, Week 3: 22,853, Week 4: 32,327, Week 5: 32,344, Week 6: 21,873, Week 7: 35,585, Week 8: 20,971.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "32,032"
+  },
+  {
+    "true": 33977,
+    "pred": 35311,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,716, Week 2: 22,853, Week 3: 32,327, Week 4: 32,344, Week 5: 21,873, Week 6: 35,585, Week 7: 20,971, Week 8: 33,618.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "35,311"
+  },
+  {
+    "true": 22698,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,853, Week 2: 32,327, Week 3: 32,344, Week 4: 21,873, Week 5: 35,585, Week 6: 20,971, Week 7: 33,618, Week 8: 33,977.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 32986,
+    "pred": 33033,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,327, Week 2: 32,344, Week 3: 21,873, Week 4: 35,585, Week 5: 20,971, Week 6: 33,618, Week 7: 33,977, Week 8: 22,698.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "33,033"
+  },
+  {
+    "true": 26853,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,344, Week 2: 21,873, Week 3: 35,585, Week 4: 20,971, Week 5: 33,618, Week 6: 33,977, Week 7: 22,698, Week 8: 32,986.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 34580,
+    "pred": 33033,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 21,873, Week 2: 35,585, Week 3: 20,971, Week 4: 33,618, Week 5: 33,977, Week 6: 22,698, Week 7: 32,986, Week 8: 26,853.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "33,033"
+  },
+  {
+    "true": 22005,
+    "pred": 22009,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,585, Week 2: 20,971, Week 3: 33,618, Week 4: 33,977, Week 5: 22,698, Week 6: 32,986, Week 7: 26,853, Week 8: 34,580.\nPromo active: No. Month: 7.\nPredict Week 9 sales:",
+    "completion": "22,009"
+  },
+  {
+    "true": 37514,
+    "pred": 33333,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 20,971, Week 2: 33,618, Week 3: 33,977, Week 4: 22,698, Week 5: 32,986, Week 6: 26,853, Week 7: 34,580, Week 8: 22,005.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "33,333"
+  },
+  {
+    "true": 23672,
+    "pred": 23019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,618, Week 2: 33,977, Week 3: 22,698, Week 4: 32,986, Week 5: 26,853, Week 6: 34,580, Week 7: 22,005, Week 8: 37,514.\nPromo active: No. Month: 7.\nPredict Week 9 sales:",
+    "completion": "23,019"
+  },
+  {
+    "true": 40966,
+    "pred": 35555,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,977, Week 2: 22,698, Week 3: 32,986, Week 4: 26,853, Week 5: 34,580, Week 6: 22,005, Week 7: 37,514, Week 8: 23,672.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "35,555"
+  },
+  {
+    "true": 22576,
+    "pred": 22009,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,698, Week 2: 32,986, Week 3: 26,853, Week 4: 34,580, Week 5: 22,005, Week 6: 37,514, Week 7: 23,672, Week 8: 40,966.\nPromo active: No. Month: 8.\nPredict Week 9 sales:",
+    "completion": "22,009"
+  },
+  {
+    "true": 35132,
+    "pred": 36333,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,986, Week 2: 26,853, Week 3: 34,580, Week 4: 22,005, Week 5: 37,514, Week 6: 23,672, Week 7: 40,966, Week 8: 22,576.\nPromo active: Yes. Month: 8.\nPredict Week 9 sales:",
+    "completion": "36,333"
+  },
+  {
+    "true": 20999,
+    "pred": 23016,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,853, Week 2: 34,580, Week 3: 22,005, Week 4: 37,514, Week 5: 23,672, Week 6: 40,966, Week 7: 22,576, Week 8: 35,132.\nPromo active: No. Month: 8.\nPredict Week 9 sales:",
+    "completion": "23,016"
+  },
+  {
+    "true": 31858,
+    "pred": 35115,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,580, Week 2: 22,005, Week 3: 37,514, Week 4: 23,672, Week 5: 40,966, Week 6: 22,576, Week 7: 35,132, Week 8: 20,999.\nPromo active: Yes. Month: 8.\nPredict Week 9 sales:",
+    "completion": "35,115"
+  },
+  {
+    "true": 20761,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,005, Week 2: 37,514, Week 3: 23,672, Week 4: 40,966, Week 5: 22,576, Week 6: 35,132, Week 7: 20,999, Week 8: 31,858.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 36983,
+    "pred": 31114,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,514, Week 2: 23,672, Week 3: 40,966, Week 4: 22,576, Week 5: 35,132, Week 6: 20,999, Week 7: 31,858, Week 8: 20,761.\nPromo active: Yes. Month: 9.\nPredict Week 9 sales:",
+    "completion": "31,114"
+  },
+  {
+    "true": 21717,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,672, Week 2: 40,966, Week 3: 22,576, Week 4: 35,132, Week 5: 20,999, Week 6: 31,858, Week 7: 20,761, Week 8: 36,983.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 32803,
+    "pred": 31925,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 40,966, Week 2: 22,576, Week 3: 35,132, Week 4: 20,999, Week 5: 31,858, Week 6: 20,761, Week 7: 36,983, Week 8: 21,717.\nPromo active: Yes. Month: 9.\nPredict Week 9 sales:",
+    "completion": "31,925"
+  },
+  {
+    "true": 22721,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,576, Week 2: 35,132, Week 3: 20,999, Week 4: 31,858, Week 5: 20,761, Week 6: 36,983, Week 7: 21,717, Week 8: 32,803.\nPromo active: No. Month: 9.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 36627,
+    "pred": 33033,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,132, Week 2: 20,999, Week 3: 31,858, Week 4: 20,761, Week 5: 36,983, Week 6: 21,717, Week 7: 32,803, Week 8: 22,721.\nPromo active: Yes. Month: 10.\nPredict Week 9 sales:",
+    "completion": "33,033"
+  },
+  {
+    "true": 22781,
+    "pred": 21056,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 20,999, Week 2: 31,858, Week 3: 20,761, Week 4: 36,983, Week 5: 21,717, Week 6: 32,803, Week 7: 22,721, Week 8: 36,627.\nPromo active: No. Month: 10.\nPredict Week 9 sales:",
+    "completion": "21,056"
+  },
+  {
+    "true": 32930,
+    "pred": 33333,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 31,858, Week 2: 20,761, Week 3: 36,983, Week 4: 21,717, Week 5: 32,803, Week 6: 22,721, Week 7: 36,627, Week 8: 22,781.\nPromo active: Yes. Month: 10.\nPredict Week 9 sales:",
+    "completion": "33,333"
+  },
+  {
+    "true": 23474,
+    "pred": 22055,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 20,761, Week 2: 36,983, Week 3: 21,717, Week 4: 32,803, Week 5: 22,721, Week 6: 36,627, Week 7: 22,781, Week 8: 32,930.\nPromo active: No. Month: 10.\nPredict Week 9 sales:",
+    "completion": "22,055"
+  },
+  {
+    "true": 36384,
+    "pred": 35511,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,983, Week 2: 21,717, Week 3: 32,803, Week 4: 22,721, Week 5: 36,627, Week 6: 22,781, Week 7: 32,930, Week 8: 23,474.\nPromo active: Yes. Month: 11.\nPredict Week 9 sales:",
+    "completion": "35,511"
+  },
+  {
+    "true": 23728,
+    "pred": 22059,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 21,717, Week 2: 32,803, Week 3: 22,721, Week 4: 36,627, Week 5: 22,781, Week 6: 32,930, Week 7: 23,474, Week 8: 36,384.\nPromo active: No. Month: 11.\nPredict Week 9 sales:",
+    "completion": "22,059"
+  },
+  {
+    "true": 33811,
+    "pred": 35515,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,803, Week 2: 22,721, Week 3: 36,627, Week 4: 22,781, Week 5: 32,930, Week 6: 23,474, Week 7: 36,384, Week 8: 23,728.\nPromo active: Yes. Month: 11.\nPredict Week 9 sales:",
+    "completion": "35,515"
+  },
+  {
+    "true": 26573,
+    "pred": 24021,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,721, Week 2: 36,627, Week 3: 22,781, Week 4: 32,930, Week 5: 23,474, Week 6: 36,384, Week 7: 23,728, Week 8: 33,811.\nPromo active: No. Month: 11.\nPredict Week 9 sales:",
+    "completion": "24,021"
+  },
+  {
+    "true": 39591,
+    "pred": 36595,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,627, Week 2: 22,781, Week 3: 32,930, Week 4: 23,474, Week 5: 36,384, Week 6: 23,728, Week 7: 33,811, Week 8: 26,573.\nPromo active: Yes. Month: 12.\nPredict Week 9 sales:",
+    "completion": "36,595"
+  },
+  {
+    "true": 26854,
+    "pred": 23019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,781, Week 2: 32,930, Week 3: 23,474, Week 4: 36,384, Week 5: 23,728, Week 6: 33,811, Week 7: 26,573, Week 8: 39,591.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "23,019"
+  },
+  {
+    "true": 48838,
+    "pred": 39440,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,930, Week 2: 23,474, Week 3: 36,384, Week 4: 23,728, Week 5: 33,811, Week 6: 26,573, Week 7: 39,591, Week 8: 26,854.\nPromo active: Yes. Month: 12.\nPredict Week 9 sales:",
+    "completion": "39,440"
+  },
+  {
+    "true": 22274,
+    "pred": 26016,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,474, Week 2: 36,384, Week 3: 23,728, Week 4: 33,811, Week 5: 26,573, Week 6: 39,591, Week 7: 26,854, Week 8: 48,838.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "26,016"
+  },
+  {
+    "true": 23721,
+    "pred": 23016,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,384, Week 2: 23,728, Week 3: 33,811, Week 4: 26,573, Week 5: 39,591, Week 6: 26,854, Week 7: 48,838, Week 8: 22,274.\nPromo active: No. Month: 12.\nPredict Week 9 sales:",
+    "completion": "23,016"
+  },
+  {
+    "true": 32556,
+    "pred": 39999,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,728, Week 2: 33,811, Week 3: 26,573, Week 4: 39,591, Week 5: 26,854, Week 6: 48,838, Week 7: 22,274, Week 8: 23,721.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "39,999"
+  },
+  {
+    "true": 22375,
+    "pred": 24019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,811, Week 2: 26,573, Week 3: 39,591, Week 4: 26,854, Week 5: 48,838, Week 6: 22,274, Week 7: 23,721, Week 8: 32,556.\nPromo active: No. Month: 1.\nPredict Week 9 sales:",
+    "completion": "24,019"
+  },
+  {
+    "true": 35695,
+    "pred": 31114,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,573, Week 2: 39,591, Week 3: 26,854, Week 4: 48,838, Week 5: 22,274, Week 6: 23,721, Week 7: 32,556, Week 8: 22,375.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "31,114"
+  },
+  {
+    "true": 24608,
+    "pred": 23023,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,591, Week 2: 26,854, Week 3: 48,838, Week 4: 22,274, Week 5: 23,721, Week 6: 32,556, Week 7: 22,375, Week 8: 35,695.\nPromo active: No. Month: 1.\nPredict Week 9 sales:",
+    "completion": "23,023"
+  },
+  {
+    "true": 38201,
+    "pred": 35355,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,854, Week 2: 48,838, Week 3: 22,274, Week 4: 23,721, Week 5: 32,556, Week 6: 22,375, Week 7: 35,695, Week 8: 24,608.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "35,355"
+  },
+  {
+    "true": 25043,
+    "pred": 22005,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 48,838, Week 2: 22,274, Week 3: 23,721, Week 4: 32,556, Week 5: 22,375, Week 6: 35,695, Week 7: 24,608, Week 8: 38,201.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "22,005"
+  },
+  {
+    "true": 35532,
+    "pred": 36535,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,274, Week 2: 23,721, Week 3: 32,556, Week 4: 22,375, Week 5: 35,695, Week 6: 24,608, Week 7: 38,201, Week 8: 25,043.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "36,535"
+  },
+  {
+    "true": 24706,
+    "pred": 25014,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,721, Week 2: 32,556, Week 3: 22,375, Week 4: 35,695, Week 5: 24,608, Week 6: 38,201, Week 7: 25,043, Week 8: 35,532.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "25,014"
+  },
+  {
+    "true": 36871,
+    "pred": 38114,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 32,556, Week 2: 22,375, Week 3: 35,695, Week 4: 24,608, Week 5: 38,201, Week 6: 25,043, Week 7: 35,532, Week 8: 24,706.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "38,114"
+  },
+  {
+    "true": 24602,
+    "pred": 25015,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 22,375, Week 2: 35,695, Week 3: 24,608, Week 4: 38,201, Week 5: 25,043, Week 6: 35,532, Week 7: 24,706, Week 8: 36,871.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "25,015"
+  },
+  {
+    "true": 35778,
+    "pred": 35954,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,695, Week 2: 24,608, Week 3: 38,201, Week 4: 25,043, Week 5: 35,532, Week 6: 24,706, Week 7: 36,871, Week 8: 24,602.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "35,954"
+  },
+  {
+    "true": 23716,
+    "pred": 25050,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,608, Week 2: 38,201, Week 3: 25,043, Week 4: 35,532, Week 5: 24,706, Week 6: 36,871, Week 7: 24,602, Week 8: 35,778.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "25,050"
+  },
+  {
+    "true": 39106,
+    "pred": 35565,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 38,201, Week 2: 25,043, Week 3: 35,532, Week 4: 24,706, Week 5: 36,871, Week 6: 24,602, Week 7: 35,778, Week 8: 23,716.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "35,565"
+  },
+  {
+    "true": 24513,
+    "pred": 24044,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 25,043, Week 2: 35,532, Week 3: 24,706, Week 4: 36,871, Week 5: 24,602, Week 6: 35,778, Week 7: 23,716, Week 8: 39,106.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "24,044"
+  },
+  {
+    "true": 35504,
+    "pred": 36054,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,532, Week 2: 24,706, Week 3: 36,871, Week 4: 24,602, Week 5: 35,778, Week 6: 23,716, Week 7: 39,106, Week 8: 24,513.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "36,054"
+  },
+  {
+    "true": 18975,
+    "pred": 24014,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,706, Week 2: 36,871, Week 3: 24,602, Week 4: 35,778, Week 5: 23,716, Week 6: 39,106, Week 7: 24,513, Week 8: 35,504.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "24,014"
+  },
+  {
+    "true": 35831,
+    "pred": 30301,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,871, Week 2: 24,602, Week 3: 35,778, Week 4: 23,716, Week 5: 39,106, Week 6: 24,513, Week 7: 35,504, Week 8: 18,975.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "30,301"
+  },
+  {
+    "true": 36709,
+    "pred": 39342,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,602, Week 2: 35,778, Week 3: 23,716, Week 4: 39,106, Week 5: 24,513, Week 6: 35,504, Week 7: 18,975, Week 8: 35,831.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "39,342"
+  },
+  {
+    "true": 25799,
+    "pred": 24055,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,778, Week 2: 23,716, Week 3: 39,106, Week 4: 24,513, Week 5: 35,504, Week 6: 18,975, Week 7: 35,831, Week 8: 36,709.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "24,055"
+  },
+  {
+    "true": 34477,
+    "pred": 35345,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,716, Week 2: 39,106, Week 3: 24,513, Week 4: 35,504, Week 5: 18,975, Week 6: 35,831, Week 7: 36,709, Week 8: 25,799.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "35,345"
+  },
+  {
+    "true": 24341,
+    "pred": 25555,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,106, Week 2: 24,513, Week 3: 35,504, Week 4: 18,975, Week 5: 35,831, Week 6: 36,709, Week 7: 25,799, Week 8: 34,477.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "25,555"
+  },
+  {
+    "true": 38702,
+    "pred": 35515,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,513, Week 2: 35,504, Week 3: 18,975, Week 4: 35,831, Week 5: 36,709, Week 6: 25,799, Week 7: 34,477, Week 8: 24,341.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "35,515"
+  },
+  {
+    "true": 20888,
+    "pred": 25015,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,504, Week 2: 18,975, Week 3: 35,831, Week 4: 36,709, Week 5: 25,799, Week 6: 34,477, Week 7: 24,341, Week 8: 38,702.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "25,015"
+  },
+  {
+    "true": 33366,
+    "pred": 35014,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 18,975, Week 2: 35,831, Week 3: 36,709, Week 4: 25,799, Week 5: 34,477, Week 6: 24,341, Week 7: 38,702, Week 8: 20,888.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "35,014"
+  },
+  {
+    "true": 24563,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,831, Week 2: 36,709, Week 3: 25,799, Week 4: 34,477, Week 5: 24,341, Week 6: 38,702, Week 7: 20,888, Week 8: 33,366.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 12410,
+    "pred": 36534,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,709, Week 2: 25,799, Week 3: 34,477, Week 4: 24,341, Week 5: 38,702, Week 6: 20,888, Week 7: 33,366, Week 8: 24,563.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "36,534"
+  },
+  {
+    "true": 8671,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 25,799, Week 2: 34,477, Week 3: 24,341, Week 4: 38,702, Week 5: 20,888, Week 6: 33,366, Week 7: 24,563, Week 8: 12,410.\nPromo active: No. Month: 1.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 29731,
+    "pred": 33333,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,477, Week 2: 24,341, Week 3: 38,702, Week 4: 20,888, Week 5: 33,366, Week 6: 24,563, Week 7: 12,410, Week 8: 8,671.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "33,333"
+  },
+  {
+    "true": 35778,
+    "pred": 33034,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,341, Week 2: 38,702, Week 3: 20,888, Week 4: 33,366, Week 5: 24,563, Week 6: 12,410, Week 7: 8,671, Week 8: 29,731.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "33,034"
+  },
+  {
+    "true": 21817,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 38,702, Week 2: 20,888, Week 3: 33,366, Week 4: 24,563, Week 5: 12,410, Week 6: 8,671, Week 7: 29,731, Week 8: 35,778.\nPromo active: No. Month: 1.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 36128,
+    "pred": 32034,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 20,888, Week 2: 33,366, Week 3: 24,563, Week 4: 12,410, Week 5: 8,671, Week 6: 29,731, Week 7: 35,778, Week 8: 21,817.\nPromo active: Yes. Month: 1.\nPredict Week 9 sales:",
+    "completion": "32,034"
+  },
+  {
+    "true": 35524,
+    "pred": 35954,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 33,366, Week 2: 24,563, Week 3: 12,410, Week 4: 8,671, Week 5: 29,731, Week 6: 35,778, Week 7: 21,817, Week 8: 36,128.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "35,954"
+  },
+  {
+    "true": 26371,
+    "pred": 22055,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 24,563, Week 2: 12,410, Week 3: 8,671, Week 4: 29,731, Week 5: 35,778, Week 6: 21,817, Week 7: 36,128, Week 8: 35,524.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "22,055"
+  },
+  {
+    "true": 34075,
+    "pred": 35353,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 12,410, Week 2: 8,671, Week 3: 29,731, Week 4: 35,778, Week 5: 21,817, Week 6: 36,128, Week 7: 35,524, Week 8: 26,371.\nPromo active: Yes. Month: 2.\nPredict Week 9 sales:",
+    "completion": "35,353"
+  },
+  {
+    "true": 26129,
+    "pred": 26555,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 8,671, Week 2: 29,731, Week 3: 35,778, Week 4: 21,817, Week 5: 36,128, Week 6: 35,524, Week 7: 26,371, Week 8: 34,075.\nPromo active: No. Month: 2.\nPredict Week 9 sales:",
+    "completion": "26,555"
+  },
+  {
+    "true": 37642,
+    "pred": 35545,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 29,731, Week 2: 35,778, Week 3: 21,817, Week 4: 36,128, Week 5: 35,524, Week 6: 26,371, Week 7: 34,075, Week 8: 26,129.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "35,545"
+  },
+  {
+    "true": 25583,
+    "pred": 26019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,778, Week 2: 21,817, Week 3: 36,128, Week 4: 35,524, Week 5: 26,371, Week 6: 34,075, Week 7: 26,129, Week 8: 37,642.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "26,019"
+  },
+  {
+    "true": 35462,
+    "pred": 36454,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 21,817, Week 2: 36,128, Week 3: 35,524, Week 4: 26,371, Week 5: 34,075, Week 6: 26,129, Week 7: 37,642, Week 8: 25,583.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "36,454"
+  },
+  {
+    "true": 25408,
+    "pred": 26055,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,128, Week 2: 35,524, Week 3: 26,371, Week 4: 34,075, Week 5: 26,129, Week 6: 37,642, Week 7: 25,583, Week 8: 35,462.\nPromo active: No. Month: 3.\nPredict Week 9 sales:",
+    "completion": "26,055"
+  },
+  {
+    "true": 39747,
+    "pred": 39115,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,524, Week 2: 26,371, Week 3: 34,075, Week 4: 26,129, Week 5: 37,642, Week 6: 25,583, Week 7: 35,462, Week 8: 25,408.\nPromo active: Yes. Month: 3.\nPredict Week 9 sales:",
+    "completion": "39,115"
+  },
+  {
+    "true": 20948,
+    "pred": 26019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,371, Week 2: 34,075, Week 3: 26,129, Week 4: 37,642, Week 5: 25,583, Week 6: 35,462, Week 7: 25,408, Week 8: 39,747.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "26,019"
+  },
+  {
+    "true": 37618,
+    "pred": 35114,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,075, Week 2: 26,129, Week 3: 37,642, Week 4: 25,583, Week 5: 35,462, Week 6: 25,408, Week 7: 39,747, Week 8: 20,948.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "35,114"
+  },
+  {
+    "true": 23737,
+    "pred": 21019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 26,129, Week 2: 37,642, Week 3: 25,583, Week 4: 35,462, Week 5: 25,408, Week 6: 39,747, Week 7: 20,948, Week 8: 37,618.\nPromo active: No. Month: 4.\nPredict Week 9 sales:",
+    "completion": "21,019"
+  },
+  {
+    "true": 36711,
+    "pred": 39995,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,642, Week 2: 25,583, Week 3: 35,462, Week 4: 25,408, Week 5: 39,747, Week 6: 20,948, Week 7: 37,618, Week 8: 23,737.\nPromo active: Yes. Month: 4.\nPredict Week 9 sales:",
+    "completion": "39,995"
+  },
+  {
+    "true": 36705,
+    "pred": 39995,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 25,583, Week 2: 35,462, Week 3: 25,408, Week 4: 39,747, Week 5: 20,948, Week 6: 37,618, Week 7: 23,737, Week 8: 36,711.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "39,995"
+  },
+  {
+    "true": 23423,
+    "pred": 24015,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 35,462, Week 2: 25,408, Week 3: 39,747, Week 4: 20,948, Week 5: 37,618, Week 6: 23,737, Week 7: 36,711, Week 8: 36,705.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "24,015"
+  },
+  {
+    "true": 34694,
+    "pred": 36515,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 25,408, Week 2: 39,747, Week 3: 20,948, Week 4: 37,618, Week 5: 23,737, Week 6: 36,711, Week 7: 36,705, Week 8: 23,423.\nPromo active: Yes. Month: 5.\nPredict Week 9 sales:",
+    "completion": "36,515"
+  },
+  {
+    "true": 23581,
+    "pred": 24044,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 39,747, Week 2: 20,948, Week 3: 37,618, Week 4: 23,737, Week 5: 36,711, Week 6: 36,705, Week 7: 23,423, Week 8: 34,694.\nPromo active: No. Month: 5.\nPredict Week 9 sales:",
+    "completion": "24,044"
+  },
+  {
+    "true": 35386,
+    "pred": 36054,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 20,948, Week 2: 37,618, Week 3: 23,737, Week 4: 36,711, Week 5: 36,705, Week 6: 23,423, Week 7: 34,694, Week 8: 23,581.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "36,054"
+  },
+  {
+    "true": 25379,
+    "pred": 24045,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 37,618, Week 2: 23,737, Week 3: 36,711, Week 4: 36,705, Week 5: 23,423, Week 6: 34,694, Week 7: 23,581, Week 8: 35,386.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "24,045"
+  },
+  {
+    "true": 38476,
+    "pred": 36045,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,737, Week 2: 36,711, Week 3: 36,705, Week 4: 23,423, Week 5: 34,694, Week 6: 23,581, Week 7: 35,386, Week 8: 25,379.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "36,045"
+  },
+  {
+    "true": 25743,
+    "pred": 24019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,711, Week 2: 36,705, Week 3: 23,423, Week 4: 34,694, Week 5: 23,581, Week 6: 35,386, Week 7: 25,379, Week 8: 38,476.\nPromo active: No. Month: 6.\nPredict Week 9 sales:",
+    "completion": "24,019"
+  },
+  {
+    "true": 39164,
+    "pred": 36456,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 36,705, Week 2: 23,423, Week 3: 34,694, Week 4: 23,581, Week 5: 35,386, Week 6: 25,379, Week 7: 38,476, Week 8: 25,743.\nPromo active: Yes. Month: 6.\nPredict Week 9 sales:",
+    "completion": "36,456"
+  },
+  {
+    "true": 23719,
+    "pred": 25019,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 23,423, Week 2: 34,694, Week 3: 23,581, Week 4: 35,386, Week 5: 25,379, Week 6: 38,476, Week 7: 25,743, Week 8: 39,164.\nPromo active: No. Month: 7.\nPredict Week 9 sales:",
+    "completion": "25,019"
+  },
+  {
+    "true": 35073,
+    "pred": 39415,
+    "store": 127,
+    "prompt": "Store 127 (Type d, Assortment: a) weekly sales history (units):\nWeek 1: 34,694, Week 2: 23,581, Week 3: 35,386, Week 4: 25,379, Week 5: 38,476, Week 6: 25,743, Week 7: 39,164, Week 8: 23,719.\nPromo active: Yes. Month: 7.\nPredict Week 9 sales:",
+    "completion": "39,415"
+  }
+]

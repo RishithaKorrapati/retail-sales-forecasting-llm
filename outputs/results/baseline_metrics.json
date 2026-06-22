@@ -1,0 +1,20 @@
+[
+  {
+    "model": "Seasonal Naive",
+    "MAE": 5317.39,
+    "RMSE": 8555.93,
+    "MAPE": 14.1
+  },
+  {
+    "model": "ARIMA(1,1,1)",
+    "MAE": 3790.64,
+    "RMSE": 4846.59,
+    "MAPE": 9.96
+  },
+  {
+    "model": "Prophet",
+    "MAE": 6271.34,
+    "RMSE": 7713.18,
+    "MAPE": 17.12
+  }
+]
